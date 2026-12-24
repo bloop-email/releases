@@ -1,0 +1,93 @@
+Package: bloop
+Architecture: arm64
+Version: 1.0.0-1
+Priority: optional
+Section: mail
+Maintainer: Bloop.email <hello@bloop.email>
+Installed-Size: 24120
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.39), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.70.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libjavascriptcoregtk-6.0-1, libpango-1.0-0 (>= 1.14.0), libwebkitgtk-6.0-4 (>= 2.39.90)
+Filename: pool/main/b/bloop/Bloop-1.0.0-arm64.deb
+Size: 7094120
+MD5sum: b3aff9fc0427b5266620e5b34127e4fb
+SHA1: 90dc5cebf427d9882c3482dbf6ed79941c34c0b9
+SHA256: 84e9fe3d633af2b2cbec855119a37c7832e4f54ea90381ef8ee769f45c498cb0
+SHA512: 5ac1bcce001cd705f20b4805c725f856ba00e93b24f89385cf415ec03c1b89b71e029bcb83eda6b97b4a860bc99dc18ff42ca4c8b3559176a6002d332481b0e6
+Homepage: https://bloop.email
+Description: Fast, native email for Linux
+ Bloop is a fast, native email app for Linux.
+
+Package: bloop
+Architecture: arm64
+Version: 1.0.1-1
+Priority: optional
+Section: mail
+Maintainer: Bloop.email <hello@bloop.email>
+Installed-Size: 24252
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.39), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.70.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libjavascriptcoregtk-6.0-1, libpango-1.0-0 (>= 1.14.0), libwebkitgtk-6.0-4 (>= 2.39.90)
+Filename: pool/main/b/bloop/Bloop-1.0.1-arm64.deb
+Size: 7149752
+MD5sum: d3eb57f61b784fa82c5f986384148e65
+SHA1: 3b1b75aad1dd7415859559c402aa5cd39313fb2a
+SHA256: 655c4264dcfd62eeb533052aa4da57c75f80e7fb95ef1d80e0c8ce6aa26013f3
+SHA512: b2684fcd92b01a7a5694683b0f970e5f57adaef93d480e2987191f65011068bbafddab33ae0d756a20626f924056ac46c2317e0af259a4313e6c694998c9a133
+Homepage: https://bloop.email
+Description: Fast, native email for Linux
+ Bloop is a fast, native email app for Linux.
+
+Package: bloop
+Architecture: arm64
+Version: 1.1.0-1
+Priority: optional
+Section: mail
+Maintainer: Bloop.email <hello@bloop.email>
+Installed-Size: 45617
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.39), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.70.0), libglib2.0-bin, libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), libjavascriptcoregtk-6.0-1, libpango-1.0-0 (>= 1.14.0), libwebkitgtk-6.0-4 (>= 2.39.90)
+Recommends: gnome-keyring | org.freedesktop.secrets, sound-theme-freedesktop
+Filename: pool/main/b/bloop/Bloop-1.1.0-arm64.deb
+Size: 12433852
+MD5sum: 201771b0ffd1fd8fe3e3f1db32f7a0a5
+SHA1: c05c7beb94cbdd109a78261753b99486bb5d7b45
+SHA256: 2504e687d39246d5717e807a072fe3f3824650138d64b45eea42b9cec268af31
+SHA512: fce54ca32c72ac313474fc53e8029af6a3d67f2bab928698af94e7355ff39545adafea33a34da4fdb636077453b343da653776488328c63eec9088a9b51031e4
+Homepage: https://bloop.email
+Description: Fast, native email for Linux
+ Bloop is a fast, native email app for Linux.
+
+Package: bloop
+Architecture: arm64
+Version: 1.1.2-1
+Priority: optional
+Section: mail
+Maintainer: Bloop.email <hello@bloop.email>
+Installed-Size: 48963
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.39), libcairo2 (>= 1.6.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.70.0), libglib2.0-bin, libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), libjavascriptcoregtk-6.0-1, libpango-1.0-0 (>= 1.14.0), libwebkitgtk-6.0-4 (>= 2.39.90)
+Recommends: gnome-keyring | org.freedesktop.secrets, sound-theme-freedesktop
+Filename: pool/main/b/bloop/Bloop-1.1.2-arm64.deb
+Size: 13685660
+MD5sum: e76fb8d22fb3a47381a672965c7a8a4c
+SHA1: 77f7801f6f3c48a98b05e4994dd29c4a43ebbe55
+SHA256: 7eba4fd4eab65830e68c4c7d4347ec00be42d46293eb1187b8dc89cf0132e5ca
+SHA512: 45a928bae7d02eb182417940d59ca40fa9c361464f94c240f6bdfe7369cf592d799393e2f04c9cac00174b527c52f95b7d9a00540d3dfbc49c96400893fb75cc
+Homepage: https://bloop.email
+Description: Fast, native email for Linux
+ Bloop is a fast, native email app for Linux.
+
+Package: bloop
+Architecture: arm64
+Version: 1.1.3-1
+Priority: optional
+Section: mail
+Maintainer: Bloop.email <hello@bloop.email>
+Installed-Size: 49037
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.39), libcairo2 (>= 1.6.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.70.0), libglib2.0-bin, libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), libjavascriptcoregtk-6.0-1, libpango-1.0-0 (>= 1.14.0), libwebkitgtk-6.0-4 (>= 2.39.90), pkexec | policykit-1
+Recommends: gnome-keyring | org.freedesktop.secrets, sound-theme-freedesktop
+Filename: pool/main/b/bloop/Bloop-1.1.3-arm64.deb
+Size: 13708296
+MD5sum: 8251aa499878edc85a4597d0885f1a05
+SHA1: acfab2076ee76aa47bee36dd2c4f631684b22630
+SHA256: e198f727c8607144a1ed95d499686294280010bc5f83bcb2bd4523c7ece15440
+SHA512: 296cb7bd170d74ba9469de5db65f52f59e2bbfa80874de9e552ae5d84a1d2803280cd67b951c2552a3dc0432e01f4c5e7f374731cb3778f1312dc40185e4f4d5
+Homepage: https://bloop.email
+Description: Fast, native email for Linux
+ Bloop is a fast, native email app for Linux.
+

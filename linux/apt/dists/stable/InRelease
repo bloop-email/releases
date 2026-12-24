@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 16 Dec 2026 18:09:04 +0000
+Description: Bloop.email for Linux
+Label: Bloop.email
+Origin: Bloop.email
+Suite: stable
+MD5Sum:
+ f3aa20101169d5b9431d9506d66f78fd             5826 main/binary-amd64/Packages
+ 1752c04f7a5c6cf46edac7ab9226a6e6             1660 main/binary-amd64/Packages.gz
+ 17de232c2e77031264200bfa3e35c8c8             5838 main/binary-arm64/Packages
+ c87cce9068dfa335f15c5a8a742971ba             1657 main/binary-arm64/Packages.gz
+SHA1:
+ 28937b4b4d443ad8ae4cb73fad0ae7a40300523a             5826 main/binary-amd64/Packages
+ c7c9c24f2a175e9494f45aeb607571e97293e8c5             1660 main/binary-amd64/Packages.gz
+ 042c9e6bf9385c3591ac4fbdd23d3d8ae625c43f             5838 main/binary-arm64/Packages
+ 20e49afb5c52b29d2d9b5654370dc8e67eeffc99             1657 main/binary-arm64/Packages.gz
+SHA256:
+ da7434d8f34b149f4ca1b87a7ad403a8ef12c9dbf9eb6c41842ceac108408e1d             5826 main/binary-amd64/Packages
+ f65223fd30679cdc8ba33c3751c13020e3ba3de4b1a3be33777d6ae6afa82b68             1660 main/binary-amd64/Packages.gz
+ 28b5623cdafca5f57386e975624ab3b437f89de06add7256cab0eab4e7cbc379             5838 main/binary-arm64/Packages
+ 7bffc4e55219df45b7f2886a924c705ae178cb6c305911b58b5a08568cf2e45c             1657 main/binary-arm64/Packages.gz
+SHA512:
+ c86edc817c7765c4dece4af25a4f0250ec5fc032a0379dc2b149df3d4ab174b97641a6e908eb5db147dda433c658175702165061e088c8b2d3a367407686ee11             5826 main/binary-amd64/Packages
+ 95578e0ee2d45b222f8276c013457d1c6325ce0d5a0e63b199be7d8b3aae46da56aca997728029a322a4a9e69201c1d6e3c2e3c7235d2be07f221683b6e93b70             1660 main/binary-amd64/Packages.gz
+ 27dbf4d3a98ab6126c9a368c5e17dafccef8b0195d82f01f5ff7c55925ad7330a089aee226669b6b31d60f561dd94b5990ed9ad06f4a1bc734fae42902292c06             5838 main/binary-arm64/Packages
+ a8ee3c5ea073613ac73849e04d0bf23fd6d2af12f2823df5462b06b9244fa79101502ef761da10a6f72ace8752d04dce43d2e98af2498fb78e7a58313332124d             1657 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEEa0+a/6jaA+LBqeMEkMYclTJjrkFAmsi08AACgkQEkMYclTJ
+jrkfWQ//VKFIbrVkOSdNhu0NxY+O0FV+oyFAGJEiqC2sdyQ6l1EwlB7ihrInFD/S
+EmRYBVgE3ZWFSwJdfQChspPQQZsmFibQr5RGvcaCnomKiEfBfHLyVTm4Fpkhrnsw
+wypx8w1eYLRBvsKtzjYb4o269ll6G6rTWudMtrxaGWgO2v8c0umjPwY6waRPPKpI
+CrLg7biwVPmZzOlIiM6hxruC47dlgmlIL2hsX8F5gtNsMfsT/sYn6OqTqNtE/wxs
+2BGety3bQOtFjXrTj3hrdbVidre6GZhfQRMwdTyUXmnDEgdmtQ0HiNTAPiFuEEUB
+ZVF9NocUFut+teWtluXysdJwNZUYChLpX3V5W0K4rqgr95WITzlIuX+L0sRuZWnl
+iNkEVxXD5dOsZQx9J3NCR5soOReieBonrpdOnLuSb092kvinuFXY7TaZxD9XJZpW
+H2R2cDGvXvwYtxJngBgfMKROtGfhQ8g0dm33/ofq/R1s37wyF45iAVR4Wsnt2xhO
+WZBCu6PwAR8pa+/3cDdIiI6+OohSIZgGxrszY7zwf9E2OnVioTDjPYazezB8Vmvk
+ZWxlnvjZtiSkfz9UjCKFmlHTNlk94bXYw6tQSQ0FgDLN9n8Ked1oNggGU5udd7jV
+u6aP/tJxU/Ljrv8j1bAQeNlOHajtRZM9RxDk7UItCgNURVrO3Gs=
+=iDwq
+-----END PGP SIGNATURE-----
